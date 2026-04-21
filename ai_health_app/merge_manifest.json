@@ -1,0 +1,11 @@
+{
+  "merged_from": [
+    "AI_Health_Flutter_Full_UI_AI_PDF_Project",
+    "AI_Health_Flutter_Repository_Local_OCR_Project"
+  ],
+  "notes": [
+    "UI screens continue using lib/models data classes and AppState sample data.",
+    "Repository/local storage/OCR mapping layer is included for next-step integration.",
+    "For immediate build stability, app runs from UI/AppState layer and keeps repository layer available in project."
+  ]
+}
